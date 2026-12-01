@@ -10,7 +10,6 @@ I'm always open to collaborating on interesting projects and learning new techno
 These are some of the major technologies that I use or have worked on in the past:
 
 
-
 **Programming Languages**
 
 |:---:|:---:|:---:|
