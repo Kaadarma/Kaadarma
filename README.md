@@ -10,11 +10,12 @@ I'm always open to collaborating on interesting projects and learning new techno
 These are some of the major technologies that I use or have worked on in the past:
 
 
-**Programming Languages**
 
+**Programming Languages**
 
 |:---:|:---:|:---:|
 | <img title="Python" alt="Python" width="40px" src="https://raw.githubusercontent.com/github/explore/master/topics/python/python.png" /> | <img title="JavaScript" alt="JavaScript" width="40px" src="https://raw.githubusercontent.com/github/explore/master/topics/javascript/javascript.png" /> | <img title="C" alt="C" width="40px" src="https://raw.githubusercontent.com/github/explore/master/topics/c/c.png" /> |
+
 
 
 **Libraries and Frameworks**
